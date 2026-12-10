@@ -1,6 +1,6 @@
 <!-- Custom Looping GIF Header Banner -->
 <div align="center">
-  <img src=""C:\Users\monda\Downloads\Explain Concept.mp4"" width="100%" alt="Header Banner" />
+  <img src=""https://pin.it/18TlyLDaY"" width="100%" alt="Header Banner" />
 </div>
 
 <!-- Centered Hero Greeting & Typing SVG -->
